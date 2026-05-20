@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+db.db
+*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Flutter specific ignores (just in case they are generated at root, though they shouldn't be)
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
